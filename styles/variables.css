@@ -17,8 +17,12 @@
 
   --container-inline-size: clamp(23.4375rem, 16.3911rem + 30.0648vw, 43.75rem);
   --button-save-icon-size: clamp(21px, calc(30.45px - 0.65vw), 28px);
+  --dialog-icon-size: 39px;
+  --like-icon-button-size: 38px;
 
-  --default-border: 2px solid #000;
+  --border-color: #000;
+  --border-width: 2px;
+  --default-border: var(--border-width) solid var(--border-color);
 
   --text-color: #000;
   --accent-color: #000;
@@ -29,4 +33,11 @@
   --content-block-bg-color: #fff;
   --button-bg-color: #fff;
   --button-hover-text-color: #fff;
+
+  --like-icon-core-color: transparent;
+  --like-icon-contour-color: #000;
+  --like-icon-main-body-color: transparent;
+  --like-icon-sparks-color: #f00;
+
+  --like-icon-animation-fill-color: #f00;
 }
