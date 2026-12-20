@@ -22,7 +22,7 @@
   background-attachment: fixed;
   min-inline-size: 375px;
   min-block-size: 100dvb;
-  font-variation-settings: 'wght' var(--main-font-wight-normal, 400);
+  font-variation-settings: 'wght' var(--main-font-weight-normal, 400);
 }
 
 .page:has(dialog[open]) {
