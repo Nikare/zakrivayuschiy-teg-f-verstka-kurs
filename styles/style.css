@@ -135,31 +135,31 @@
   max-inline-size: 100%;
 }
 
-.card__image--filtered-1 {
+.card__image--filtered_sepia_saturate {
   filter: sepia(0.4) saturate(0.5);
 }
 
-.card__image--filtered-2 {
+.card__image--filtered_saturate {
   filter: saturate(4);
 }
 
-.card__image--filtered-3 {
+.card__image--filtered_sepia_hue-rotate_saturate_brightness {
   filter: sepia(0.1) hue-rotate(30deg) saturate(1.15) brightness(0.97);
 }
 
-.card__image--filtered-4 {
+.card__image--filtered_invert_contrast {
   filter: invert(1) contrast(0.55);
 }
 
-.card__image--filtered-5 {
+.card__image--filtered_sepia {
   filter: sepia(0.9);
 }
 
-.card__image--filtered-6 {
+.card__image--filtered_blur {
   filter: blur(20px);
 }
 
-.card__image--filtered-7 {
+.card__image--filtered_invert_hue-rotate_saturate_contrast_blur {
   filter: invert(0.375) hue-rotate(90deg) saturate(1.8) contrast(1.5) blur(2px);
 }
 
@@ -348,6 +348,7 @@
   font-family: var(--accent-font-family, sans-serif);
   font-size: var(--dialog-font-size);
   line-height: 1.5;
+  text-transform: uppercase;
 }
 
 .dialog__button {
